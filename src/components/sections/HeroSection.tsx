@@ -1,17 +1,18 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { MessageCircle } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { useState } from "react";
 
 const chatMessages = [
-  { type: "user", text: "Need a haircut near me" },
-  { type: "bino", text: "I found 3 salons nearby! Here are the best offers:" },
-  { type: "bino", text: "💇 Elite Salon - ₹299 | 4.8⭐ | 2km away" },
-  { type: "bino", text: "💇 Style Studio - ₹350 | 4.9⭐ | 1.5km away" },
-  { type: "bino", text: "Which one would you like to book?" },
+  { type: "user", text: "Looking for a good restaurant near me" },
+  { type: "bino", text: "I found 3 great restaurants nearby! Here are the top picks:" },
+  { type: "bino", text: "🍽️ Spice Hub - ₹500 avg | 4.7⭐ | North Indian | 2km away" },
+  { type: "bino", text: "🍝 Pasta Palace - ₹600 avg | 4.8⭐ | Italian | 1.2km away" },
+  { type: "bino", text: "Which one would you like to reserve?" },
 ];
 
-export const Hero = () => {
+
+export const HeroSection = () => {
   const [showChat, setShowChat] = useState(false);
 
   return (
@@ -32,14 +33,14 @@ export const Hero = () => {
               Over WhatsApp.
             </h1>
             <p className="text-xl text-muted-foreground max-w-xl">
-              Bino connects you to salons, rides, hotels, services and more — all by just sending a message.
+              Bino connects you to Local Businesses, Transportation, Restaurants, Hotels & Stays, Travels & Tours, Home Services, Professional Services and Healthcare — all by just sending a message.
             </p>
             <Button
               size="lg"
               onClick={() => setShowChat(!showChat)}
               className="bg-primary hover:bg-primary-dark text-primary-foreground font-semibold px-8 py-6 text-lg rounded-full shadow-lg hover:shadow-xl transition-all"
             >
-              <MessageCircle className="mr-2 h-5 w-5" />
+             <FaWhatsapp /> 
               Try a sample search
             </Button>
           </motion.div>
@@ -55,7 +56,7 @@ export const Hero = () => {
               {/* WhatsApp header */}
               <div className="bg-primary text-primary-foreground p-4 flex items-center space-x-3">
                 <div className="w-10 h-10 bg-primary-foreground rounded-full flex items-center justify-center">
-                  <MessageCircle className="h-6 w-6 text-primary" />
+                <FaWhatsapp style={{ color: 'rgb(90 62 223)'}}  />
                 </div>
                 <div>
                   <h3 className="font-semibold">Bino</h3>
@@ -95,8 +96,8 @@ export const Hero = () => {
       </div>
 
       {/* Decorative elements */}
-      <div className="absolute top-20 right-20 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-20 left-20 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
+      <div className="absolute top-20 right-20 w-72 h-72 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-20 left-20 w-96 h-96 bg-accent/10 rounded-full blur-3xl pointer-events-none" />
     </section>
   );
 };

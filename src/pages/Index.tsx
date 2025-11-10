@@ -1,8 +1,7 @@
-import { Hero } from "@/components/Hero";
-import { ProblemSection } from "@/components/ProblemSection";
-import { SolutionSection } from "@/components/SolutionSection";
-import { HowItWorks } from "@/components/HowItWorks";
-import { FinalCTA } from "@/components/FinalCTA";
+import { HeroSection as Hero } from "@/components/sections/HeroSection";
+import { ProblemSection } from "@/components/sections/ProblemSection";
+import { SolutionSection } from "@/components/sections/SolutionSection";
+import { FinalCTASection as FinalCTA } from "@/components/sections/FinalCTASection";
 
 const Index = () => {
   return (
@@ -10,7 +9,6 @@ const Index = () => {
       <Hero />
       <ProblemSection />
       <SolutionSection />
-      <HowItWorks />
       <FinalCTA />
     </div>
   );

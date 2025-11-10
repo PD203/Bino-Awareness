@@ -2,14 +2,14 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Button } from "@/components/ui/button";
-import { MessageCircle, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 
-export const FinalCTA = () => {
+export const FinalCTASection = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.3 });
 
   const handleWhatsAppClick = () => {
-    // Replace with actual WhatsApp number
     window.open("https://wa.me/1234567890?text=Hi%20Bino,%20I%20need%20help%20finding%20a%20service", "_blank");
   };
 
@@ -34,9 +34,9 @@ export const FinalCTA = () => {
             <Button
               size="lg"
               onClick={handleWhatsAppClick}
-              className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-12 py-8 text-2xl rounded-full shadow-2xl hover:shadow-primary/50 transition-all group"
+              className="bg-[#25D366] hover:bg-primary/90 text-primary-foreground font-bold px-12 py-8 text-2xl rounded-full shadow-2xl hover:shadow-primary/50 transition-all group"
             >
-              <MessageCircle className="mr-3 h-8 w-8" />
+              <FaWhatsapp/>
               Start Chat
               <ArrowRight className="ml-3 h-8 w-8 group-hover:translate-x-2 transition-transform" />
             </Button>

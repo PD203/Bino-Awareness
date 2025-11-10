@@ -1,73 +1,73 @@
-# Welcome to your Lovable project
+# BinoAwareness
 
-## Project info
+This is the official landing page for Bino, a service that connects you to local businesses, transportation, restaurants, and more, all through WhatsApp.
 
-**URL**: https://lovable.dev/projects/23a167b5-c9cc-4f40-9eaf-549eb9aa67f7
+## Description
 
-## How can I edit this code?
+BinoAwareness is a modern, responsive landing page built to showcase the features and benefits of Bino. It's designed to be fast, engaging, and to encourage users to try the service on WhatsApp.
 
-There are several ways of editing your application.
+## Getting Started
 
-**Use Lovable**
+These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/23a167b5-c9cc-4f40-9eaf-549eb9aa67f7) and start prompting.
+### Prerequisites
 
-Changes made via Lovable will be committed automatically to this repo.
+You need to have [Node.js](https://nodejs.org/) and [npm](https://www.npmjs.com/) (or [bun](https://bun.sh/)) installed on your machine.
 
-**Use your preferred IDE**
+### Installation
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1.  Clone the repo
+    ```sh
+    git clone https://github.com/your_username_/BinoAwareness.git
+    ```
+2.  Install NPM packages
+    ```sh
+    npm install
+    ```
+    or if you are using bun
+    ```sh
+    bun install
+    ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Usage
 
-Follow these steps:
+To start the development server, run:
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+This will start the Vite development server, and you can view the website at `http://localhost:8080`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+To build the project for production, run:
 
-**Use GitHub Codespaces**
+```sh
+npm run build
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+This will create a `dist` folder with the optimized production build.
 
-## What technologies are used for this project?
+## Tech Stack
 
-This project is built with:
+*   **Framework**: [React](https://reactjs.org/)
+*   **Build Tool**: [Vite](https://vitejs.dev/)
+*   **Language**: [TypeScript](https://www.typescriptlang.org/)
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+*   **UI Components**: [shadcn/ui](https://ui.shadcn.com/)
+*   **Animation**: [Framer Motion](https://www.framer.com/motion/)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Folder Structure
 
-## How can I deploy this project?
+The project follows a structured folder organization to keep the codebase clean and scalable.
 
-Simply open [Lovable](https://lovable.dev/projects/23a167b5-c9cc-4f40-9eaf-549eb9aa67f7) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+```
+/src
+├── assets/         # Static assets like images and videos
+├── components/     # Reusable React components
+│   ├── layout/     # Global layout components (e.g., Navbar, Footer)
+│   ├── sections/   # Page-specific sections (e.g., HeroSection, ProblemSection)
+│   └── ui/         # Reusable UI elements (e.g., Button, Card)
+├── hooks/          # Custom React hooks
+├── lib/            # Utility functions
+└── pages/          # Top-level page components
+```
