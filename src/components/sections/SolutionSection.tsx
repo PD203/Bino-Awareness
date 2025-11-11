@@ -54,7 +54,7 @@ export const SolutionSection = () => {
             <div className="absolute inset-0 bg-destructive/10 blur-3xl rounded-full" />
             <video
               className="w-full h-auto rounded-2xl shadow-lg border border-border"
-              src={Illustration}
+              src="https://res.cloudinary.com/dpfvh7e5x/video/upload/v1762841617/VID-20251111-WA0002_hnyzby.mp4"
               autoPlay
               loop
               muted
